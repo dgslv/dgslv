@@ -31,9 +31,17 @@ Today I'm the dedicated engineer on an enterprise account, where I build and run
 **Observability** · Sentry · PostHog · Grafana · SigNoz
 **AI** · LLM scoring and validation · evals · coding agents
 
-#### Before this
+#### Projects I've worked on
 
-Built a self-service data platform and orchestration (Airflow, dbt, Airbyte) at an accounting-tech company, and backend services, Kafka integrations and the first Kubernetes cluster at a food-tech startup.
+- AI lead scoring and market intelligence for an enterprise B2B sales team: a family of products, each with its own scoring, data pipeline, API and dashboard.
+- Call-quality scoring for a contact center, from transcription to LLM grading and an A/B testing dashboard.
+- An LLM quality platform that compares model and prompt versions against human feedback.
+- Infrastructure and security for an AI platform: Kubernetes, release pipelines, monitoring, secrets and key rotation.
+- A self-service data platform and automated bank reconciliation for accounting software.
+- Data infrastructure and Spark tuning at a digital payments company.
+- Ordering integrations, an NLP chatbot and a first Kubernetes cluster at a food-tech startup.
+
+#### Education
 
 BSc in Information Systems, Universidade Federal do Rio Grande (FURG). Advanced Program in Data Science and Decision Making, Insper.
 
@@ -41,7 +49,13 @@ BSc in Information Systems, Universidade Federal do Rio Grande (FURG). Advanced 
 
 - **[farejador-alugueis](https://github.com/dgslv/farejador-alugueis)**: watches rental listings and alerts you when a new apartment fits your budget, with a desktop app for macOS and Windows. Because searching by hand is a waste of a Saturday.
 - **[cluster-cd-action](https://github.com/dgslv/cluster-cd-action)**: a GitHub Action for continuous delivery to Kubernetes.
-- **meuplano** (private): a personal finance planner, live and still evolving, for runway, scenarios and USD/BRL.
+- **meuplano** (private): my personal finance planner, live and still evolving. Web and desktop app.
+  - Runway: how many months your savings last at your current spending, or on essentials only.
+  - Scenarios: switch on a car, an apartment or a job change and see every cost that follows, such as insurance, taxes and maintenance.
+  - Monte Carlo: 1,000+ simulations of unexpected expenses, with 80%, 90% and 95% confidence ranges.
+  - Five-year projection, adjusted for inflation.
+  - Income and expenses in USD and BRL, shown in both.
+  - A spending plan split into fixed costs, savings, investments and guilt-free money.
 
 #### Beyond code
 
