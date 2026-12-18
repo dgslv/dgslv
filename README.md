@@ -45,7 +45,7 @@ BSc in Information Systems, Universidade Federal do Rio Grande (FURG). Advanced 
 
 #### Beyond code
 
-Endurance training, mostly running, tracked more closely than most of my dashboards. Personal finance nerd. Portuguese, English and some Spanish.
+Endurance training, mostly running, tracked more closely than most of my dashboards. Portuguese, English and some Spanish.
 
 ---
 
