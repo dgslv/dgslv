@@ -41,7 +41,7 @@ BSc in Information Systems, Universidade Federal do Rio Grande (FURG). Advanced 
 
 - **[farejador-alugueis](https://github.com/dgslv/farejador-alugueis)**: watches rental listings and alerts you when a new apartment fits your budget, with a desktop app for macOS and Windows. Because searching by hand is a waste of a Saturday.
 - **[cluster-cd-action](https://github.com/dgslv/cluster-cd-action)**: a GitHub Action for continuous delivery to Kubernetes.
-- **meuplano** (private, in progress): a personal finance planner for runway, scenarios and USD/BRL.
+- **meuplano** (private): a personal finance planner, live and still evolving, for runway, scenarios and USD/BRL.
 
 #### Beyond code
 
